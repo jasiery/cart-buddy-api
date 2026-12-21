@@ -36,12 +36,8 @@ public class Budget extends BaseEntity {
     @Column(nullable = false, length = 20)
     private BudgetStatus status = BudgetStatus.ACTIVE;
 
-    @OneToOne(
-            mappedBy = "budget",
-            cascade = CascadeType.ALL,
-            orphanRemoval = true,
-            fetch = FetchType.EAGER
-    )
+    @OneToOne
+    @JoinColumn(name = "cart_id")
     private Cart cart;
 
 }

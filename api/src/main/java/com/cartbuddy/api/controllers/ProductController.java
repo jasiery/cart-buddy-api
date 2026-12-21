@@ -3,7 +3,6 @@ package com.cartbuddy.api.controllers;
 
 import com.cartbuddy.api.requests.ProductRequest;
 import com.cartbuddy.api.services.ProductService;
-import com.cartbuddy.api.services.productService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
