@@ -37,7 +37,7 @@ public class CartController {
         return cartService.getCart(budgetGroupId);
     }
 
-    @PostMapping("/{cartId}/add-product/{productId")
+    @PostMapping("/{cartId}/add-product/{productId}")
     public ResponseEntity<?> addProductToCart(@PathVariable
                                               int cartId,
                                               int productId) {

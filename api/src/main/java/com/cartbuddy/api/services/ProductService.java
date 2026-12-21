@@ -4,7 +4,6 @@ import com.cartbuddy.api.requests.ProductRequest;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 
-@Service
 public interface ProductService {
 
     ResponseEntity<?> createProduct(ProductRequest productRequest);

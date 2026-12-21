@@ -8,7 +8,9 @@ import com.cartbuddy.api.requests.ProductRequest;
 import com.cartbuddy.api.responses.SuccessResponse;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Service;
 
+@Service
 public class ProductServiceImpl implements ProductService {
 
     @Autowired
